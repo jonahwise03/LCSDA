@@ -1,0 +1,2 @@
+include ':app', ':YouTubeAndroidPlayerApi', ':picasso-2.5.3-20160126.171624-19-javadoc'
+rootProject.name='LCSDA'

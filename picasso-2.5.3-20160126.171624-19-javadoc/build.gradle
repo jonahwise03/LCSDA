@@ -1,0 +1,2 @@
+configurations.maybeCreate("default")
+artifacts.add("default", file('picasso-2.5.3-20160126.171624-19-javadoc.jar'))
